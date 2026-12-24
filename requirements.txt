@@ -1,0 +1,4 @@
+# Official local play instructions, Python >= 3.11
+# https://www.kaggle.com/competitions/generalist-gaming-agent/data
+playwright==1.60.0
+Pillow==12.3.0

@@ -1,0 +1,30 @@
+# Local setup
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+.kaggle/
+kaggle*.json
+access_token
+*.key
+
+# Private kit, recordings, notebooks with output cells and run results
+/data/*
+!/data/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/notebooks/*
+!/notebooks/.gitkeep
+/outputs/
+*.zip
+*.tar*
+*.mp4
+*.webm
+*.parquet
+*.safetensors
+*.pt
+*.pth
+*.gguf
